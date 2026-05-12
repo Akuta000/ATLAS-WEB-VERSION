@@ -1,0 +1,9 @@
+{
+  "name": "ATLAS - Intelligent Space Management",
+  "description": "Automated Tracking and Location-Aware System for Intelligent Space Management at Bicol University Polangui.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}
